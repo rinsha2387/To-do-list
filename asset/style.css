@@ -4,12 +4,14 @@
     font-family: 'poppins',sans-serif;
     box-sizing: border-box;
 }
+
 .container{
     width: 100%;
-    background: linear-gradient(#f7cac9,#91a8d0);
+    background: #ebe9e9;
     padding: 10px;
     min-height: 100vh;
 }
+
 .todo-app{
 width: 100%;
 background: transparent;
@@ -17,10 +19,11 @@ margin: 100px auto 20px;
 padding: 40px 30px 70px;
 max-width: 540px;
 border-radius: 10px;
-border:1.5px solid #bc73c4 ;
+border:1.5px solid #966149 ;
 }
+
 .todo-app h2{
-    color:  #bc73c4;
+    color:  #966149;
     display:flex;
     align-items: center;
     margin-bottom: 20px;
@@ -31,6 +34,7 @@ border:1.5px solid #bc73c4 ;
     width: 60px;
     margin-left: 10px;
 }
+
 .row{
     display:flex;
     align-items: center;
@@ -40,6 +44,7 @@ border:1.5px solid #bc73c4 ;
     padding-left: 20px;
     margin-bottom: 25px;
 }
+
 input{
     flex: 1;
     border: none;
@@ -47,16 +52,27 @@ input{
     background: transparent;
     padding: 10px;
 }
-button{
+
+.Add-btn{
     border: none;
     outline: none;
     padding: 16px 50px;
-    background: #bc73c4;
+    background: #966149;
     color: #fff;
     font-size: 16px;
     border-radius: 40px;
     cursor: pointer;
+    font-weight: bolder;
 }
+.filter-btn{
+    background-color: #d48f6ebc;
+    border: none;
+    padding: 6px;
+    margin:3px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
 ul li{
     list-style: none;
     font-size: 17px;
@@ -65,29 +81,16 @@ ul li{
     user-select:none ;
     position: relative;
 }
-ul li::before{
-    content: ' ';
-    position: absolute;
-    height: 28px;
-    width: 28px;
-    border-radius: 50%;
-    top: 8px;
-    background-image: url(unchekked.png);
-    background-size: cover;
-    background-position: center;
-    left:8px;
-}
+
 ul li.checked{
      color: #555;
     text-decoration: line-through;
 }
-ul li.checked::before{
-    background-image: url(checked.png);
 
+.Add:hover{
+    background: #966149e2;
 }
-button:hover{
-    background: #d09bd5
-}
+
 ul li span{
     position: absolute;
     right:0 ;
@@ -95,11 +98,12 @@ ul li span{
     width: 40px;
     height:40px ;
     font-size: 22px;
-    color: #555;
+    color: #141414;
     line-height:40px ;
     text-align: center;
 }
+
 ul li span:hover{
-   background:#edeef0 ;
+   background:#c2c2c3 ;
    border-radius:17px ;
 }
